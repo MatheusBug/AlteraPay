@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Símbolo A dinâmico da AlteraPay dentro da safe zone (30..78) -->
+    <path
+        android:fillColor="#00C853"
+        android:pathData="M53,30 C57,28 61,31 64,37 L77,70 C79,76 72,79 68,74 L61,59 C56,57 50,59 46,63 C49,54 54,50 58,51 L54,41 C52,36 49,32 53,30 Z" />
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M52,30 C57,28 61,32 57,40 L43,72 C40,78 32,75 35,68 L48,37 C49,33 50,31 52,30 Z" />
+</vector>

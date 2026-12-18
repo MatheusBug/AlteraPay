@@ -1,0 +1,3975 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "AlteraPay Mobile UI",
+      "children": [
+        {
+          "type": "frame",
+          "id": "m7X05",
+          "x": 0,
+          "y": -270,
+          "name": "Components",
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "#101010",
+          "cornerRadius": 16,
+          "gap": 28,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "gFJzL",
+              "name": "AlteraPay Mark",
+              "width": 40,
+              "height": 40,
+              "reusable": true,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "GnbsN",
+                  "x": 4,
+                  "y": 5,
+                  "name": "Mark Left Ribbon",
+                  "width": 19,
+                  "height": 30,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 150,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#7CFF00",
+                        "position": 0
+                      },
+                      {
+                        "color": "#00FF66",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "geometry": "M15 2c4-2 7 2 4 8l-10 24c-2 4-8 2-6-3l9-24c1-3 2-4 3-5z",
+                  "viewBox": [
+                    0,
+                    0,
+                    24,
+                    38
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "d335SQ",
+                  "x": 14,
+                  "y": 5,
+                  "name": "Mark Right Arch",
+                  "width": 22,
+                  "height": 30,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#00FF66",
+                        "position": 0
+                      },
+                      {
+                        "color": "#00A844",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "geometry": "M6 2c4-2 7 0 9 5l10 24c2 5-4 7-7 3l-5-12c-4-2-8 0-11 3 2-7 6-10 9-9l-3-7c-2-4-4-6-2-7z",
+                  "viewBox": [
+                    0,
+                    0,
+                    28,
+                    38
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "F7AcW",
+              "name": "AlteraPay Wordmark",
+              "reusable": true,
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "VpMBJ",
+                  "type": "ref",
+                  "ref": "gFJzL",
+                  "name": "WM Mark",
+                  "width": 28,
+                  "height": 28
+                },
+                {
+                  "type": "frame",
+                  "id": "dTlPO",
+                  "name": "WM Text",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YsYRe",
+                      "name": "WM Altera",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 19,
+                      "fontWeight": "700",
+                      "content": "Altera"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bS7sZ",
+                      "name": "WM Pay",
+                      "fill": "$neon",
+                      "fontFamily": "$font-display",
+                      "fontSize": 19,
+                      "fontWeight": "700",
+                      "content": "Pay"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NkJsr",
+              "name": "Status Bar",
+              "width": 390,
+              "height": 52,
+              "reusable": true,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "r8B6SU",
+                  "name": "SB Time",
+                  "fill": "$text-primary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "content": "21:24"
+                },
+                {
+                  "type": "frame",
+                  "id": "XHs2o",
+                  "name": "SB Right",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Krddv",
+                      "name": "SB NFC",
+                      "fill": "$neon",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "NFC"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "fpRB3",
+                      "name": "SB Wifi",
+                      "width": 15,
+                      "height": 15,
+                      "library": "lucide",
+                      "icon": "wifi",
+                      "fill": "$text-primary"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "Jk9uL",
+                      "name": "SB Battery",
+                      "width": 17,
+                      "height": 17,
+                      "library": "lucide",
+                      "icon": "battery-full",
+                      "fill": "$text-primary"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eq4rt",
+              "name": "Bottom Tab Bar",
+              "width": 350,
+              "height": 58,
+              "stroke": "$border-subtle",
+              "strokeWidth": 1,
+              "fill": "$bg-surface",
+              "cornerRadius": 29,
+              "reusable": true,
+              "gap": 4,
+              "padding": [
+                5,
+                6
+              ],
+              "justifyContent": "space_around",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w0YTs",
+                  "name": "Tab Inicio",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$neon-soft",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "iOgZD",
+                      "name": "Tab Inicio Ico",
+                      "width": 18,
+                      "height": 18,
+                      "library": "lucide",
+                      "icon": "house",
+                      "fill": "$neon"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KVeMu",
+                      "name": "Tab Inicio Txt",
+                      "fill": "$neon",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Início"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oz6pQ",
+                  "name": "Tab Pagar",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "eSy4H",
+                      "name": "Tab Pagar Ico",
+                      "width": 18,
+                      "height": 18,
+                      "library": "lucide",
+                      "icon": "nfc",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "azi0c",
+                      "name": "Tab Pagar Txt",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Pagar"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HX9PE",
+                  "name": "Tab Historico",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 2,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "p5XjZK",
+                      "name": "Tab Historico Ico",
+                      "width": 18,
+                      "height": 18,
+                      "library": "lucide",
+                      "icon": "history",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ryqUP",
+                      "name": "Tab Historico Txt",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Histórico"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B67NTs",
+              "name": "Tx Row",
+              "width": 350,
+              "stroke": "#1E1E1E",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "reusable": true,
+              "gap": 12,
+              "padding": [
+                12,
+                4
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qCvPi",
+                  "name": "Tx Icon Circle",
+                  "width": 36,
+                  "height": 36,
+                  "fill": "$neon-soft",
+                  "cornerRadius": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "p97D8p",
+                      "name": "Tx Arrow",
+                      "width": 17,
+                      "height": 17,
+                      "library": "lucide",
+                      "icon": "arrow-down-left",
+                      "fill": "$neon"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sM5ds",
+                  "name": "Tx Copy",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "UQnay",
+                      "name": "Tx Title",
+                      "width": "fill_container",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "Recebimento NFC",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dK98e",
+                      "name": "Tx Sub",
+                      "width": "fill_container",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Hoje · 21:18",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iD7Ya",
+                  "name": "Tx Right",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "djUoc",
+                      "name": "Tx Value",
+                      "fill": "$neon",
+                      "fontFamily": "$font-display",
+                      "fontSize": 15,
+                      "fontWeight": "700",
+                      "content": "+$25.00"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sP89U",
+                      "name": "Tx State",
+                      "fill": "$text-muted",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Confirmado"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HqkyX",
+          "x": 0,
+          "y": 0,
+          "name": "01 · Onboarding",
+          "width": 390,
+          "height": 844,
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "$bg-app",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "GRpjF",
+              "type": "ref",
+              "ref": "NkJsr",
+              "name": "S1 StatusBar"
+            },
+            {
+              "type": "frame",
+              "id": "WA0d6",
+              "name": "S1 Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                24,
+                24,
+                32,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "W6Egqb",
+                  "name": "S1 Hero",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "piwsA",
+                      "name": "S1 App Icon",
+                      "width": 92,
+                      "height": 92,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#00FF6630",
+                        "blur": 36
+                      },
+                      "stroke": "$neon-border",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 26,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "n7etpc",
+                          "type": "ref",
+                          "ref": "gFJzL",
+                          "name": "S1 Mark",
+                          "width": 52,
+                          "height": 52
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OUcxl",
+                      "name": "S1 Title Row",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FzFFk",
+                          "name": "S1 Altera",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-display",
+                          "fontSize": 34,
+                          "fontWeight": "700",
+                          "content": "Altera"
+                        },
+                        {
+                          "type": "text",
+                          "id": "reosl",
+                          "name": "S1 Pay",
+                          "fill": "$neon",
+                          "fontFamily": "$font-display",
+                          "fontSize": 34,
+                          "fontWeight": "700",
+                          "content": "Pay"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jb2gl",
+                      "name": "S1 Slogan",
+                      "width": 290,
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "textAlign": "center",
+                      "content": "Dinheiro sem fronteiras, com mais liberdade.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "x0Jc1",
+                      "name": "S1 Pill",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 99,
+                      "gap": 8,
+                      "padding": [
+                        6,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "rr88B",
+                          "name": "S1 Dot",
+                          "width": 7,
+                          "height": 7,
+                          "fill": "$neon"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CyCip",
+                          "name": "S1 Pill Txt",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "Solana Devnet · Não-custodial"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d0bcu",
+                  "name": "S1 Actions",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RkPQC",
+                      "name": "S1 Criar",
+                      "width": "fill_container",
+                      "height": 54,
+                      "fill": "$neon",
+                      "cornerRadius": 27,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L9Q6c1",
+                          "name": "S1 Criar Txt",
+                          "fill": "$on-neon",
+                          "fontFamily": "$font-display",
+                          "fontSize": 16,
+                          "fontWeight": "700",
+                          "content": "Criar carteira"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZKXHH",
+                      "name": "S1 Importar",
+                      "width": "fill_container",
+                      "height": 50,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 25,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZkeJ7",
+                          "name": "S1 Importar Txt",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "Já tenho uma carteira"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KXddI",
+          "x": 438,
+          "y": 0,
+          "name": "02 · Home (Carteira)",
+          "width": 390,
+          "height": 844,
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "$bg-app",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "ldsEL",
+              "type": "ref",
+              "ref": "NkJsr",
+              "name": "S2 StatusBar"
+            },
+            {
+              "type": "frame",
+              "id": "mclH1",
+              "name": "S2 Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                8,
+                20,
+                14,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TwLoX",
+                  "name": "S2 Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "S0T6xD",
+                      "type": "ref",
+                      "ref": "F7AcW",
+                      "name": "S2 Wordmark"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B6dVm",
+                      "name": "S2 Wallet Btn",
+                      "width": 38,
+                      "height": 38,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 19,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "Q6nwmr",
+                          "name": "S2 Wallet Ico",
+                          "width": 17,
+                          "height": 17,
+                          "library": "lucide",
+                          "icon": "wallet",
+                          "fill": "$text-primary"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Uc3ua",
+                  "name": "S2 Balance Card",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "fill": "$bg-surface",
+                  "cornerRadius": 22,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p7tfD",
+                      "name": "S2 Card Top",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DjGFn",
+                          "name": "S2 Bal Label",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "content": "Saldo disponível"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sSfsn",
+                          "name": "S2 Top Controls",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "u4QPJx",
+                              "name": "S2 Currency Pill",
+                              "stroke": "$border-subtle",
+                              "strokeWidth": 1,
+                              "fill": "$bg-elevated",
+                              "cornerRadius": 99,
+                              "gap": 2,
+                              "padding": 3,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "BcDre",
+                                  "name": "S2 Currency Pill BRL",
+                                  "fill": "$neon",
+                                  "cornerRadius": 99,
+                                  "padding": [
+                                    4,
+                                    10
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Xv4Nc",
+                                      "name": "S2 Currency Pill BRL Txt",
+                                      "fill": "$on-neon",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 12,
+                                      "fontWeight": "700",
+                                      "content": "BRL"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "TTpPD",
+                                  "name": "S2 Currency Pill USDC",
+                                  "fill": "#00000000",
+                                  "cornerRadius": 99,
+                                  "padding": [
+                                    4,
+                                    10
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "R6AfV",
+                                      "name": "S2 Currency Pill USDC Txt",
+                                      "fill": "$text-secondary",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 12,
+                                      "fontWeight": "700",
+                                      "content": "USDC"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon",
+                              "id": "XSthC",
+                              "name": "S2 Eye Ico",
+                              "width": 18,
+                              "height": 18,
+                              "library": "lucide",
+                              "icon": "eye",
+                              "fill": "$text-secondary"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xCNZn",
+                      "name": "S2 Amount Row",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "onkNd",
+                          "name": "S2 Bal Val",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-display",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "content": "R$ 826,50"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cwQM4",
+                          "name": "S2 Bal Unit",
+                          "fill": "$neon",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "e6x7I",
+                      "name": "S2 Equiv Txt",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "≈ $142.50 USDC · 1 USD = R$ 5,80"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u6CkN",
+                      "name": "S2 Card Meta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fpoKf",
+                          "name": "S2 Addr Row",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ybRMe",
+                              "name": "S2 Addr Txt",
+                              "fill": "$text-secondary",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Cf9a…YLQP"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "dGhJS",
+                              "name": "S2 Copy Ico",
+                              "width": 13,
+                              "height": 13,
+                              "library": "lucide",
+                              "icon": "copy",
+                              "fill": "$text-secondary"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "D2NDfV",
+                          "name": "S2 Off Badge",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "Y5QJr",
+                              "name": "S2 Off Dot",
+                              "width": 6,
+                              "height": 6,
+                              "fill": "$neon"
+                            },
+                            {
+                              "type": "text",
+                              "id": "QB9Fj",
+                              "name": "S2 Off Txt",
+                              "fill": "$neon",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Offline pronto"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i4VhVL",
+                  "name": "S2 Quick Actions",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "F2LjOo",
+                      "name": "QA Pagar",
+                      "width": "fill_container",
+                      "height": 74,
+                      "stroke": "$neon",
+                      "strokeWidth": 1,
+                      "fill": "$neon",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "KoB2Y",
+                          "name": "QA Ico Pagar",
+                          "width": 22,
+                          "height": 22,
+                          "library": "lucide",
+                          "icon": "nfc",
+                          "fill": "$on-neon"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FtpD9",
+                          "name": "QA Txt Pagar",
+                          "fill": "$on-neon",
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "Pagar"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ESIKK",
+                      "name": "QA Receber",
+                      "width": "fill_container",
+                      "height": 74,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "bLAAM",
+                          "name": "QA Ico Receber",
+                          "width": 22,
+                          "height": 22,
+                          "library": "lucide",
+                          "icon": "arrow-down-left",
+                          "fill": "$text-primary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Nk72E",
+                          "name": "QA Txt Receber",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "Receber"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iZ4JT",
+                      "name": "QA QR",
+                      "width": "fill_container",
+                      "height": 74,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "zVVp1",
+                          "name": "QA Ico QR",
+                          "width": 22,
+                          "height": 22,
+                          "library": "lucide",
+                          "icon": "qr-code",
+                          "fill": "$text-primary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LwdTJ",
+                          "name": "QA Txt QR",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "QR"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kXoKv",
+                      "name": "QA Mais",
+                      "width": "fill_container",
+                      "height": 74,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "G0xr6V",
+                          "name": "QA Ico Mais",
+                          "width": 22,
+                          "height": 22,
+                          "library": "lucide",
+                          "icon": "ellipsis",
+                          "fill": "$text-primary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qmk96",
+                          "name": "QA Txt Mais",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "Mais"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "l5a28n",
+                  "name": "S2 Mov Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LbPdT",
+                      "name": "S2 Mov Title",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 15,
+                      "fontWeight": "700",
+                      "content": "Movimentações"
+                    },
+                    {
+                      "type": "text",
+                      "id": "evK4K",
+                      "name": "S2 Mov Link",
+                      "fill": "$neon",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Ver tudo >"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jpLyI",
+                  "name": "S2 Tx List",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "lxC37",
+                      "type": "ref",
+                      "ref": "B67NTs",
+                      "name": "S2 Tx 1",
+                      "width": "fill_container"
+                    },
+                    {
+                      "id": "JWtXU",
+                      "type": "ref",
+                      "ref": "B67NTs",
+                      "name": "S2 Tx 2",
+                      "width": "fill_container",
+                      "descendants": {
+                        "qCvPi": {
+                          "fill": "#FFB0201A"
+                        },
+                        "p97D8p": {
+                          "icon": "arrow-up-right",
+                          "fill": "$warn-amber"
+                        },
+                        "UQnay": {
+                          "content": "8xKp…4mQa"
+                        },
+                        "dK98e": {
+                          "content": "19:50 · offline"
+                        },
+                        "djUoc": {
+                          "content": "-$8.50",
+                          "fill": "$text-primary"
+                        },
+                        "sP89U": {
+                          "content": "Pendente",
+                          "fill": "$warn-amber"
+                        }
+                      }
+                    },
+                    {
+                      "id": "Xg0TK",
+                      "type": "ref",
+                      "ref": "B67NTs",
+                      "name": "S2 Tx 3",
+                      "width": "fill_container",
+                      "descendants": {
+                        "qCvPi": {
+                          "fill": "$bg-elevated"
+                        },
+                        "p97D8p": {
+                          "icon": "arrow-up-right",
+                          "fill": "$text-secondary"
+                        },
+                        "UQnay": {
+                          "content": "Cf9a…YLQP"
+                        },
+                        "dK98e": {
+                          "content": "16:15"
+                        },
+                        "djUoc": {
+                          "content": "-$12.00",
+                          "fill": "$text-primary"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "BztrO",
+                  "type": "ref",
+                  "ref": "eq4rt",
+                  "name": "S2 TabBar",
+                  "width": "fill_container"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CWok7",
+          "x": 876,
+          "y": 0,
+          "name": "03 · Cobrar — Valor",
+          "width": 390,
+          "height": 844,
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "$bg-app",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "SLZCy",
+              "type": "ref",
+              "ref": "NkJsr",
+              "name": "S3 StatusBar"
+            },
+            {
+              "type": "frame",
+              "id": "o5V5Ya",
+              "name": "S3 Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                8,
+                20,
+                24,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PRg8h",
+                  "name": "S3 TopBar",
+                  "width": "fill_container",
+                  "height": 42,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GSHEw",
+                      "name": "S3 Back",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 19,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "ImDdS",
+                          "name": "S3 BackIco",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "chevron-left",
+                          "fill": "$text-primary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "FCFka",
+                      "name": "S3 Title",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 19,
+                      "fontWeight": "700",
+                      "content": "Receber"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "k8D0fg",
+                  "name": "S3 Display",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ghB1y",
+                      "name": "S3 Currency Pill",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 99,
+                      "gap": 2,
+                      "padding": 3,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fBlXU",
+                          "name": "S3 Currency Pill BRL",
+                          "fill": "$neon",
+                          "cornerRadius": 99,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "n3RS2h",
+                              "name": "S3 Currency Pill BRL Txt",
+                              "fill": "$on-neon",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "content": "BRL"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t1xHG",
+                          "name": "S3 Currency Pill USDC",
+                          "fill": "#00000000",
+                          "cornerRadius": 99,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "T1ji2f",
+                              "name": "S3 Currency Pill USDC Txt",
+                              "fill": "$text-secondary",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "content": "USDC"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R3VcEl",
+                      "name": "S3 Num",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VJBHO",
+                          "name": "S3 Dollar",
+                          "fill": "$text-muted",
+                          "fontFamily": "$font-display",
+                          "fontSize": 32,
+                          "fontWeight": "600",
+                          "content": "R$"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Gf8ii",
+                          "name": "S3 Val",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-display",
+                          "fontSize": 60,
+                          "fontWeight": "700",
+                          "content": "50,00"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "g24ss",
+                      "name": "S3 Unit",
+                      "fill": "$neon",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "≈ $8.62 USDC · 1 USD = R$ 5,80"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yibXG",
+                  "name": "S3 Chips",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sH54g",
+                      "name": "Chip $5",
+                      "width": "fill_container",
+                      "height": 36,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 18,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hQPYj",
+                          "name": "Chip Txt $5",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "R$ 10"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Pw71G",
+                      "name": "Chip $10",
+                      "width": "fill_container",
+                      "height": 36,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 18,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m3XYlS",
+                          "name": "Chip Txt $10",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "R$ 25"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FkipC",
+                      "name": "Chip $25",
+                      "width": "fill_container",
+                      "height": 36,
+                      "stroke": "$neon-border",
+                      "strokeWidth": 1,
+                      "fill": "$neon-soft",
+                      "cornerRadius": 18,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kKSch",
+                          "name": "Chip Txt $25",
+                          "fill": "$neon",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "R$ 50"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MlQ2I",
+                      "name": "Chip $50",
+                      "width": "fill_container",
+                      "height": 36,
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 18,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Q3maa",
+                          "name": "Chip Txt $50",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "R$ 100"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "t85N7",
+                  "name": "S3 Keypad",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "m9geV",
+                      "name": "Pad 1",
+                      "width": "fill_container",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "h2PCUn",
+                          "name": "Key 1",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nWatA",
+                              "name": "Key Txt 1",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "1"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "D7GfF9",
+                          "name": "Key 2",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LKH4F",
+                              "name": "Key Txt 2",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "2"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Mw7Iy",
+                          "name": "Key 3",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FZbkK",
+                              "name": "Key Txt 3",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "3"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Fl30Z",
+                      "name": "Pad 4",
+                      "width": "fill_container",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "R6ZUU",
+                          "name": "Key 4",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "c366h",
+                              "name": "Key Txt 4",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "4"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "R3BzE",
+                          "name": "Key 5",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "iW6Gd",
+                              "name": "Key Txt 5",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "5"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jhJ6E",
+                          "name": "Key 6",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dAh1v",
+                              "name": "Key Txt 6",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "6"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pr4H7",
+                      "name": "Pad 7",
+                      "width": "fill_container",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "z74uK",
+                          "name": "Key 7",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "E5UUQf",
+                              "name": "Key Txt 7",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "7"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dvx4s",
+                          "name": "Key 8",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lBOW3",
+                              "name": "Key Txt 8",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "8"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "W4IQk",
+                          "name": "Key 9",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GCM1B",
+                              "name": "Key Txt 9",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "9"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qgp1U",
+                      "name": "Pad .",
+                      "width": "fill_container",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Hcv3I",
+                          "name": "Key .",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "U0qcGe",
+                              "name": "Key Txt .",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O7VjA3",
+                          "name": "Key 0",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "oSqkK",
+                              "name": "Key Txt 0",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "0"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xivmM",
+                          "name": "Key ⌫",
+                          "width": "fill_container",
+                          "height": 58,
+                          "cornerRadius": 16,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "WRkRI",
+                              "name": "Key Txt ⌫",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-display",
+                              "fontSize": 24,
+                              "fontWeight": "600",
+                              "content": "⌫"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d3rPuJ",
+                  "name": "S3 Btn Cobrar",
+                  "width": "fill_container",
+                  "height": 54,
+                  "fill": "$neon",
+                  "cornerRadius": 27,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nXJ3b",
+                      "name": "S3 Btn Txt",
+                      "fill": "$on-neon",
+                      "fontFamily": "$font-display",
+                      "fontSize": 16,
+                      "fontWeight": "700",
+                      "content": "Cobrar R$ 50,00"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qKurN",
+          "x": 1314,
+          "y": 0,
+          "name": "04 · Cobrar — NFC e QR",
+          "width": 390,
+          "height": 844,
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "$bg-app",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "tAyQ6",
+              "type": "ref",
+              "ref": "NkJsr",
+              "name": "S4 StatusBar"
+            },
+            {
+              "type": "frame",
+              "id": "I9fusG",
+              "name": "S4 Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                8,
+                20,
+                28,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TfuZR",
+                  "name": "Cobrar TopBar",
+                  "width": "fill_container",
+                  "height": 42,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "i6b7N",
+                      "name": "Cobrar Back",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 19,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "p9BvoF",
+                          "name": "Cobrar BackIco",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "chevron-left",
+                          "fill": "$text-primary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "X3rGE8",
+                      "name": "Cobrar Heading",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 19,
+                      "fontWeight": "700",
+                      "content": "Cobrar"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y6nXDe",
+                  "name": "S4 Amount",
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    0,
+                    0,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "q4LO27",
+                      "name": "S4 Val",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 40,
+                      "fontWeight": "700",
+                      "content": "$25.00"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bRO28",
+                      "name": "S4 Unit",
+                      "fill": "$neon",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "USDC"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MXEDh",
+                  "name": "S4 NFC Cue",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": [
+                    8,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qMI4O",
+                      "name": "S4 NFC Circle",
+                      "width": 72,
+                      "height": 72,
+                      "stroke": "$neon-border",
+                      "strokeWidth": 1,
+                      "fill": "$neon-soft",
+                      "cornerRadius": 36,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "IR6uc",
+                          "name": "S4 NFC Ico",
+                          "width": 32,
+                          "height": 32,
+                          "library": "lucide",
+                          "icon": "nfc",
+                          "fill": "$neon"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Tb5eJ",
+                      "name": "S4 Cue Txt",
+                      "width": "fill_container",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 17,
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                      "content": "Encoste o celular para pagar",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iGfS8",
+                  "name": "S4 QR Card",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 22,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "S9boTu",
+                      "name": "S4 QR Matrix",
+                      "width": 184,
+                      "height": 184,
+                      "fill": "#FFFFFF",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pMWR0",
+                          "name": "QR Row 0",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "PwWue",
+                              "name": "QR Cell 0_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "bOydX",
+                              "name": "QR Cell 0_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "TyvAR",
+                              "name": "QR Cell 0_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "L0ciL",
+                              "name": "QR Cell 0_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "KVoDi",
+                              "name": "QR Cell 0_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Fbcdh",
+                              "name": "QR Cell 0_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "oaU12",
+                              "name": "QR Cell 0_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Y1iCq",
+                              "name": "QR Cell 0_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "UUym5",
+                              "name": "QR Cell 0_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kPprT",
+                          "name": "QR Row 1",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "o0pTE",
+                              "name": "QR Cell 1_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "EGJiV",
+                              "name": "QR Cell 1_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "z3QA2",
+                              "name": "QR Cell 1_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "x12IxQ",
+                              "name": "QR Cell 1_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Tg53g",
+                              "name": "QR Cell 1_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "W8ycFs",
+                              "name": "QR Cell 1_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "nBnc6",
+                              "name": "QR Cell 1_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "AqXB1",
+                              "name": "QR Cell 1_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "nfVr9",
+                              "name": "QR Cell 1_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "owEDm",
+                          "name": "QR Row 2",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "rkWyH",
+                              "name": "QR Cell 2_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "fHwno",
+                              "name": "QR Cell 2_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "kmsNd",
+                              "name": "QR Cell 2_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "ZuVls",
+                              "name": "QR Cell 2_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "xPnBr",
+                              "name": "QR Cell 2_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "H7dtc9",
+                              "name": "QR Cell 2_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "b21I7",
+                              "name": "QR Cell 2_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "x4lHPo",
+                              "name": "QR Cell 2_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "HNFN3",
+                              "name": "QR Cell 2_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "erbmN",
+                          "name": "QR Row 3",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "YZoki",
+                              "name": "QR Cell 3_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "osNF7",
+                              "name": "QR Cell 3_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "v57wX",
+                              "name": "QR Cell 3_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "d2LLYm",
+                              "name": "QR Cell 3_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "cC8vT",
+                              "name": "QR Cell 3_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "UOxjZ",
+                              "name": "QR Cell 3_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "HkuKu",
+                              "name": "QR Cell 3_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "i3s7eF",
+                              "name": "QR Cell 3_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "A39uS",
+                              "name": "QR Cell 3_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jbugV",
+                          "name": "QR Row 4",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "eIdGK",
+                              "name": "QR Cell 4_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "u8w03t",
+                              "name": "QR Cell 4_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "TIdsr",
+                              "name": "QR Cell 4_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "dV2JR",
+                              "name": "QR Cell 4_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "sOHfI",
+                              "name": "QR Cell 4_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "jZEKK",
+                              "name": "QR Cell 4_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "jCc20",
+                              "name": "QR Cell 4_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "A8zG2",
+                              "name": "QR Cell 4_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "dhHYq",
+                              "name": "QR Cell 4_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WZvs1",
+                          "name": "QR Row 5",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "rHuLY",
+                              "name": "QR Cell 5_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "L0Iuv",
+                              "name": "QR Cell 5_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "wpfKz",
+                              "name": "QR Cell 5_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "V6dqkB",
+                              "name": "QR Cell 5_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "yIuO3",
+                              "name": "QR Cell 5_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "PnAJ5",
+                              "name": "QR Cell 5_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "kDVAH",
+                              "name": "QR Cell 5_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "jwBir",
+                              "name": "QR Cell 5_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "URngp",
+                              "name": "QR Cell 5_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WJQfV",
+                          "name": "QR Row 6",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jhXw1",
+                              "name": "QR Cell 6_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Ligl9",
+                              "name": "QR Cell 6_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "rsuHO",
+                              "name": "QR Cell 6_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "H7G04j",
+                              "name": "QR Cell 6_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "CQtXa",
+                              "name": "QR Cell 6_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "agim8",
+                              "name": "QR Cell 6_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "u8w2kR",
+                              "name": "QR Cell 6_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "ZUNKz",
+                              "name": "QR Cell 6_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "MryWJ",
+                              "name": "QR Cell 6_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UbPzv",
+                          "name": "QR Row 7",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "D6Juh7",
+                              "name": "QR Cell 7_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "jyl5r",
+                              "name": "QR Cell 7_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "VsxQi",
+                              "name": "QR Cell 7_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "MG8H3",
+                              "name": "QR Cell 7_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "FObCU",
+                              "name": "QR Cell 7_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "U3FvOA",
+                              "name": "QR Cell 7_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "V1P9DI",
+                              "name": "QR Cell 7_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "vsdYE",
+                              "name": "QR Cell 7_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "tSMuQ",
+                              "name": "QR Cell 7_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ajlma",
+                          "name": "QR Row 8",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "w3co2",
+                              "name": "QR Cell 8_0",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "hzuK3",
+                              "name": "QR Cell 8_1",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "rHVDP",
+                              "name": "QR Cell 8_2",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "qjYcY",
+                              "name": "QR Cell 8_3",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "JehJ2",
+                              "name": "QR Cell 8_4",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Z4DTV",
+                              "name": "QR Cell 8_5",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "RxEHN",
+                              "name": "QR Cell 8_6",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "n4jFyN",
+                              "name": "QR Cell 8_7",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Ht9Xi",
+                              "name": "QR Cell 8_8",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "fill": "#0B0B0B",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "c6E4V",
+                      "name": "S4 QR Hint",
+                      "fill": "#475569",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "content": "ou escaneie o QR"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LQ9q3",
+                  "name": "S4 Status",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "fill": "$bg-surface",
+                  "cornerRadius": 99,
+                  "gap": 8,
+                  "padding": [
+                    6,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "pPUwo",
+                      "name": "S4 Dot",
+                      "width": 7,
+                      "height": 7,
+                      "fill": "$neon"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NgSAF",
+                      "name": "S4 Status Txt",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Aguardando aproximação…"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XtiKY",
+                  "name": "S4 Spacer",
+                  "width": "fill_container",
+                  "height": "fill_container"
+                },
+                {
+                  "type": "text",
+                  "id": "WOcXr",
+                  "name": "S4 Cancel",
+                  "fill": "$text-secondary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "content": "Cancelar"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "xEHlg",
+          "x": 1752,
+          "y": 0,
+          "name": "05 · Pagar — Confirmação",
+          "width": 390,
+          "height": 844,
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "$bg-app",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "C2JV9w",
+              "type": "ref",
+              "ref": "NkJsr",
+              "name": "S5 StatusBar"
+            },
+            {
+              "type": "frame",
+              "id": "dii9s",
+              "name": "S5 Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                8,
+                20,
+                28,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GYNQA",
+                  "name": "Pagar TopBar",
+                  "width": "fill_container",
+                  "height": 42,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ygRYm",
+                      "name": "Pagar Back",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 19,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "F1saz",
+                          "name": "Pagar BackIco",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "chevron-left",
+                          "fill": "$text-primary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "uQ2BG",
+                      "name": "Pagar Heading",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 19,
+                      "fontWeight": "700",
+                      "content": "Pagar"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sY1Xj",
+                  "name": "S5 Hero",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NrFo2",
+                      "name": "S5 Currency Pill",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 99,
+                      "gap": 2,
+                      "padding": 3,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "N6PUzS",
+                          "name": "S5 Currency Pill BRL",
+                          "fill": "$neon",
+                          "cornerRadius": 99,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xpoGo",
+                              "name": "S5 Currency Pill BRL Txt",
+                              "fill": "$on-neon",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "content": "BRL"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lM5YV",
+                          "name": "S5 Currency Pill USDC",
+                          "fill": "#00000000",
+                          "cornerRadius": 99,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "J9IeBf",
+                              "name": "S5 Currency Pill USDC Txt",
+                              "fill": "$text-secondary",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "content": "USDC"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "z3F4O",
+                      "name": "S5 Label",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "content": "Você vai pagar"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P4ivwY",
+                      "name": "S5 Num",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "G6IRJ",
+                          "name": "S5 Val",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-display",
+                          "fontSize": 52,
+                          "fontWeight": "700",
+                          "content": "R$ 50,00"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "r0pEdm",
+                      "name": "S5 Usdc Equiv",
+                      "fill": "$neon",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "8.62 USDC"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pQsqY",
+                      "name": "S5 Recipient",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 99,
+                      "gap": 8,
+                      "padding": [
+                        7,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "B18mC",
+                          "name": "S5 Dest Ico",
+                          "width": 14,
+                          "height": 14,
+                          "library": "lucide",
+                          "icon": "wallet",
+                          "fill": "$neon"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rAZfU",
+                          "name": "S5 Dest Txt",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "content": "Para Cf9a…YLQP"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FBfUR",
+                  "name": "S5 Info Card",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "fill": "$bg-surface",
+                  "cornerRadius": 18,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qrCQK",
+                      "name": "S5 Row Saldo",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "J5tJ8",
+                          "name": "S5 K Saldo",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "content": "Seu saldo (BRL)"
+                        },
+                        {
+                          "type": "text",
+                          "id": "X0Hz2Y",
+                          "name": "S5 V Saldo",
+                          "fill": "$neon",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "R$ 826,50"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RV7cV",
+                      "name": "S5 Row Rede",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NJIQS",
+                          "name": "S5 K Rede",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "content": "Cotação"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fhTkQ",
+                          "name": "S5 V Rede",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "1 USDC = R$ 5,80"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U61GJd",
+                      "name": "S5 Row Taxa estimada",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NFE26",
+                          "name": "S5 K Taxa estimada",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "content": "Taxa estimada"
+                        },
+                        {
+                          "type": "text",
+                          "id": "P6h34n",
+                          "name": "S5 V Taxa estimada",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "~$0.0001"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "B6sJX",
+                  "name": "S5 Actions",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RL1XX",
+                      "name": "S5 Btn Confirmar",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$neon",
+                      "cornerRadius": 28,
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "cPaky",
+                          "name": "S5 Bio Ico",
+                          "width": 22,
+                          "height": 22,
+                          "library": "Material Symbols Rounded",
+                          "icon": "fingerprint",
+                          "fill": "$on-neon"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oJk51",
+                          "name": "S5 Bio Txt",
+                          "fill": "$on-neon",
+                          "fontFamily": "$font-display",
+                          "fontSize": 16,
+                          "fontWeight": "700",
+                          "content": "Confirmar com biometria"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "LqSCP",
+                      "name": "S5 Cancel",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "Cancelar"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "XS6m1",
+          "x": 2190,
+          "y": 0,
+          "name": "06 · Pagamento Confirmado",
+          "width": 390,
+          "height": 844,
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "$bg-app",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "i0JEl",
+              "type": "ref",
+              "ref": "NkJsr",
+              "name": "S6 StatusBar"
+            },
+            {
+              "type": "frame",
+              "id": "HAcGp",
+              "name": "S6 Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                20,
+                24,
+                28,
+                24
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gNFfR",
+                  "name": "S6 Hero",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AZ2I7",
+                      "name": "S6 Check Circle",
+                      "width": 88,
+                      "height": 88,
+                      "stroke": "$neon-border",
+                      "strokeWidth": 2,
+                      "fill": "$neon-soft",
+                      "cornerRadius": 44,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "oQvSA",
+                          "name": "S6 Check Ico",
+                          "width": 42,
+                          "height": 42,
+                          "library": "lucide",
+                          "icon": "check",
+                          "fill": "$neon"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "BGLXx",
+                      "name": "S6 Title",
+                      "fill": "$neon",
+                      "fontFamily": "$font-display",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Pago"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mFdTv",
+                      "name": "S6 Amt Row",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "p1riBu",
+                          "name": "S6 Val",
+                          "fill": "$text-primary",
+                          "fontFamily": "$font-display",
+                          "fontSize": 44,
+                          "fontWeight": "700",
+                          "content": "$25.00"
+                        },
+                        {
+                          "type": "text",
+                          "id": "u6n7jK",
+                          "name": "S6 Unit",
+                          "fill": "$neon",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "content": "USDC"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d57pZ",
+                      "name": "S6 Summary Card",
+                      "width": "fill_container",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CYp6E",
+                          "name": "S6 Row Destinatário",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q19XQ",
+                              "name": "S6 K Destinatário",
+                              "fill": "$text-secondary",
+                              "fontFamily": "$font-body",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "Destinatário"
+                            },
+                            {
+                              "type": "text",
+                              "id": "PAUXV",
+                              "name": "S6 V Destinatário",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Cf9a…YLQP"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tGhMu",
+                          "name": "S6 Row Data",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PQRZQ",
+                              "name": "S6 K Data",
+                              "fill": "$text-secondary",
+                              "fontFamily": "$font-body",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "Data"
+                            },
+                            {
+                              "type": "text",
+                              "id": "E8yHE",
+                              "name": "S6 V Data",
+                              "fill": "$text-primary",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "17/12 · 21:24"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "en3Kl",
+                  "name": "S6 Explorer",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "XPknd",
+                      "name": "S6 Exp Ico",
+                      "width": 15,
+                      "height": 15,
+                      "library": "lucide",
+                      "icon": "external-link",
+                      "fill": "$neon"
+                    },
+                    {
+                      "type": "text",
+                      "id": "I1TFOz",
+                      "name": "S6 Exp Txt",
+                      "fill": "$neon",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Ver na blockchain"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gPooX",
+                  "name": "S6 Btn Concluir",
+                  "width": "fill_container",
+                  "height": 54,
+                  "fill": "$neon",
+                  "cornerRadius": 27,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MswdV",
+                      "name": "S6 Btn Txt",
+                      "fill": "$on-neon",
+                      "fontFamily": "$font-display",
+                      "fontSize": 16,
+                      "fontWeight": "700",
+                      "content": "Concluir"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "BwPQh",
+          "x": 2628,
+          "y": 0,
+          "name": "07 · Histórico",
+          "width": 390,
+          "height": 844,
+          "stroke": "$border-subtle",
+          "strokeWidth": 1,
+          "fill": "$bg-app",
+          "cornerRadius": 36,
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "id": "j2yr0",
+              "type": "ref",
+              "ref": "NkJsr",
+              "name": "S7 StatusBar"
+            },
+            {
+              "type": "frame",
+              "id": "Z16bK",
+              "name": "S7 Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                8,
+                20,
+                14,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "T7vBI",
+                  "name": "Histórico TopBar",
+                  "width": "fill_container",
+                  "height": 42,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fiona",
+                      "name": "Histórico Back",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "$bg-elevated",
+                      "cornerRadius": 19,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "hAmzk",
+                          "name": "Histórico BackIco",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "chevron-left",
+                          "fill": "$text-primary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "dY3m8",
+                      "name": "Histórico Heading",
+                      "fill": "$text-primary",
+                      "fontFamily": "$font-display",
+                      "fontSize": 19,
+                      "fontWeight": "700",
+                      "content": "Histórico"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yF4aw",
+                  "name": "S7 Filters",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "g3MFHb",
+                      "name": "Filter Todas",
+                      "stroke": "$neon",
+                      "strokeWidth": 1,
+                      "fill": "$neon",
+                      "cornerRadius": 99,
+                      "padding": [
+                        7,
+                        15
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jfkhw",
+                          "name": "Filter Txt Todas",
+                          "fill": "$on-neon",
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "Todas"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sBmPZ",
+                      "name": "Filter Recebidas",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 99,
+                      "padding": [
+                        7,
+                        15
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f2NBk",
+                          "name": "Filter Txt Recebidas",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "Recebidas"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HB57j",
+                      "name": "Filter Enviadas",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": 1,
+                      "fill": "$bg-surface",
+                      "cornerRadius": 99,
+                      "padding": [
+                        7,
+                        15
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qu64L",
+                          "name": "Filter Txt Enviadas",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "content": "Enviadas"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "iHFYd",
+                  "name": "S7 Today",
+                  "fill": "$text-muted",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "HOJE"
+                },
+                {
+                  "type": "frame",
+                  "id": "Jhjkn",
+                  "name": "S7 Tx List",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "Ah3yt",
+                      "type": "ref",
+                      "ref": "B67NTs",
+                      "name": "S7 Tx 1",
+                      "width": "fill_container"
+                    },
+                    {
+                      "id": "CEeRh",
+                      "type": "ref",
+                      "ref": "B67NTs",
+                      "name": "S7 Tx 2",
+                      "width": "fill_container",
+                      "descendants": {
+                        "qCvPi": {
+                          "fill": "#FFB0201A"
+                        },
+                        "p97D8p": {
+                          "icon": "arrow-up-right",
+                          "fill": "$warn-amber"
+                        },
+                        "UQnay": {
+                          "content": "8xKp…4mQa"
+                        },
+                        "dK98e": {
+                          "content": "19:50 · offline"
+                        },
+                        "djUoc": {
+                          "content": "-$8.50",
+                          "fill": "$text-primary"
+                        },
+                        "sP89U": {
+                          "content": "Pendente",
+                          "fill": "$warn-amber"
+                        }
+                      }
+                    },
+                    {
+                      "id": "verKv",
+                      "type": "ref",
+                      "ref": "B67NTs",
+                      "name": "S7 Tx 3",
+                      "width": "fill_container",
+                      "descendants": {
+                        "qCvPi": {
+                          "fill": "$bg-elevated"
+                        },
+                        "p97D8p": {
+                          "icon": "arrow-up-right",
+                          "fill": "$text-secondary"
+                        },
+                        "UQnay": {
+                          "content": "Cf9a…YLQP"
+                        },
+                        "dK98e": {
+                          "content": "16:15"
+                        },
+                        "djUoc": {
+                          "content": "-$12.00",
+                          "fill": "$text-primary"
+                        }
+                      }
+                    },
+                    {
+                      "id": "vjtzK",
+                      "type": "ref",
+                      "ref": "B67NTs",
+                      "name": "S7 Tx 4",
+                      "width": "fill_container",
+                      "descendants": {
+                        "UQnay": {
+                          "content": "Recebimento QR"
+                        },
+                        "dK98e": {
+                          "content": "14:02"
+                        },
+                        "djUoc": {
+                          "content": "+$50.00"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "DWSD6",
+                  "type": "ref",
+                  "ref": "eq4rt",
+                  "name": "S7 TabBar",
+                  "width": "fill_container",
+                  "descendants": {
+                    "w0YTs": {
+                      "fill": "#00000000"
+                    },
+                    "iOgZD": {
+                      "fill": "$text-secondary"
+                    },
+                    "KVeMu": {
+                      "fill": "$text-secondary"
+                    },
+                    "HX9PE": {
+                      "fill": "$neon-soft"
+                    },
+                    "p5XjZK": {
+                      "fill": "$neon"
+                    },
+                    "ryqUP": {
+                      "fill": "$neon"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg-app": {
+      "type": "color",
+      "value": "#0B0B0B"
+    },
+    "bg-surface": {
+      "type": "color",
+      "value": "#141414"
+    },
+    "bg-elevated": {
+      "type": "color",
+      "value": "#1C1C1C"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#242424"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#9A9A9A"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#666666"
+    },
+    "warn-amber": {
+      "type": "color",
+      "value": "#FFB020"
+    },
+    "font-display": {
+      "type": "string",
+      "value": "Montserrat"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Montserrat"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    },
+    "neon": {
+      "type": "color",
+      "value": "#00FF66"
+    },
+    "neon-soft": {
+      "type": "color",
+      "value": "#00FF661A"
+    },
+    "neon-border": {
+      "type": "color",
+      "value": "#00FF664D"
+    },
+    "on-neon": {
+      "type": "color",
+      "value": "#0B0B0B"
+    },
+    "danger-red": {
+      "type": "color",
+      "value": "#FF5A5F"
+    },
+    "neon-lime": {
+      "type": "color",
+      "value": "#7CFF00"
+    }
+  },
+  "fileToken": "ccb8b3ff-1e45-42c6-a70a-d34d4b3e938a"
+}
